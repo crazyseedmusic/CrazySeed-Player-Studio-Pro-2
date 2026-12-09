@@ -17,6 +17,8 @@ jobs:
           java-version: '17'
       - name: Install
         run: npm install
+      - name: Add Android
+        run: npx cap add android
       - name: Sync
         run: npx cap sync android
       - name: Build APK
